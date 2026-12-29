@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>AtomVPN</AssemblyName>
+    <RootNamespace>AtomVpn</RootNamespace>
+    <Version>1.0.0</Version>
+    <!-- Single-file publish is configured in the GitHub Actions workflow:
+         dotnet publish -r win-x64 -p:PublishSingleFile=true -p:SelfContained=true -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.ServiceProcess.ServiceController" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
