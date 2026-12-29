@@ -1,0 +1,19 @@
+# Secrets — never commit keys or client configs
+*.key
+*.conf
+!android/**/*.conf
+clients/
+keystore/
+*.jks
+*.keystore
+local.properties
+
+# Build outputs
+android/app/build/
+android/build/
+android/.gradle/
+windows/**/bin/
+windows/**/obj/
+publish/
+*.apk
+*.exe
